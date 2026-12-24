@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Sohan Mahmud — Portfolio
 
-# Run and deploy your AI Studio app
+A personal portfolio built with React, TypeScript, and Vite. It presents my background, services, skills, selected work, and contact information, with an optional AI assistant.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/drive/1ytxCIcee2pDLJVHfeaS0LWI7OY1LMeK0
+**Requirements:** Node.js and npm.
 
-## Run Locally
+```bash
+npm install
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+To enable the AI assistant, create a `.env.local` file in the project root and add:
 
+```dotenv
+VITE_GEMINI_API_KEY=your_api_key_here
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Then restart the development server. Do not commit `.env.local` or real API keys. Vite exposes `VITE_` variables in browser code, so restrict the key with your provider and use a server-side integration for credentials that must remain secret.
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Tech stack
+
+- React and TypeScript
+- Vite
+- Framer Motion and GSAP
+- Google Gemini API (AI assistant)
